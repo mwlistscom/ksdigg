@@ -127,4 +127,4 @@ purchase data.
 
 ## License
 
-[MIT](LICENSE) © 2026 mwlistscom
+[MIT](LICENSE) © 2026 Jules Potvin
