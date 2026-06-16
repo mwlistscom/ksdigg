@@ -1,0 +1,31 @@
+# --- Python virtual environment (recreate with setup.ps1) ---
+venv/
+.venv/
+
+# --- Browser profile: contains YOUR logged-in session. Never commit. ---
+chrome_profile/
+
+# --- Optional local auth (never commit) ---
+cookies.json
+config.ini
+
+# --- Local machine config (interpreter path, etc.) ---
+gui_config.json
+
+# --- Scraped data & generated reports (personal; recreated by the app) ---
+*.db
+king_soopers_report.html
+king_soopers_report.xlsx
+inflation_report.html
+debug_dumps/
+
+# --- Python caches ---
+__pycache__/
+*.py[cod]
+
+# --- Editor / tooling / OS ---
+.claude/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,9 @@
+# King Soopers scraper dependencies
+# (gui.py itself needs none of these — only Python stdlib/Tkinter.
+#  These are required by the scripts the GUI launches.)
+playwright
+beautifulsoup4
+pandas
+matplotlib
+openpyxl
+python-dateutil
